@@ -11,6 +11,8 @@ features of the program:
 7. Print a random song
 8. Quit
 
+
+
 1. The first feature, Add a song, once selected prompts the user to enter the song title, artist, and plays. This is then used to create an object which is then added to a playlist so that there is a list of all the objects(songs), the menu is then shown again on screen.
 
 2. The remove a song feature prompts a user to enter the title of the song they would like to remove, this is then used to search through the playlist to see if there is a song that matches the string, if so, the song is then removed from the playlist. If the song title does not match, an error message will be displayed and the menu will be shown again.

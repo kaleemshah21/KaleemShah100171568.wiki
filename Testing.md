@@ -25,4 +25,5 @@
 | Test Number | Screen Print |
 | -------- | -------- |
 | 1.a | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/1.a%20test.png"> |
+| 1.b | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/1.b%20test.png"> |
 

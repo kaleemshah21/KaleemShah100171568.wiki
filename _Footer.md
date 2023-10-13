@@ -7,15 +7,15 @@ Features required for the project:
 3. Print a list of all the songs stored
 4. Print a list of songs over a given number of plays
 
-| Song Name                  | Artist Name       |
-| -------------------------- | ----------------- |
-| Electric Dreams at Midnight | Luna Aurora       |
-| Whispers in the Rain       | Silver Harmony    |
-| Neon Sunshine              | Dreamcatcher      |
-| Crystal Embrace            | Midnight Mirage   |
-| Starry Serenade            | Celestial Serenity|
-| Velvet Skies               | Phoenix Rising    |
-| Echoes of Tomorrow         | Aurora Borealis   |
-| Lost in the Labyrinth of Love | Echo Enigma     |
-| Invisible Wings            | Velvet Shadows    |
-| Enchanted Moonlight        | Solar Flare Orchestra |
+| Song Name                  | Artist Name       | Plays |
+| -------------------------- | ----------------- | ----- |
+| Electric Dreams at Midnight | Luna Aurora       | 72    |
+| Whispers in the Rain       | Silver Harmony    | 45    |
+| Neon Sunshine              | Dreamcatcher      | 89    |
+| Crystal Embrace            | Midnight Mirage   | 12    |
+| Starry Serenade            | Celestial Serenity | 61    |
+| Velvet Skies               | Phoenix Rising    | 34    |
+| Echoes of Tomorrow         | Aurora Borealis   | 98    |
+| Lost in the Labyrinth of Love | Echo Enigma     | 27    |
+| Invisible Wings            | Velvet Shadows    | 55    |
+| Enchanted Moonlight        | Solar Flare Orchestra | 76    |

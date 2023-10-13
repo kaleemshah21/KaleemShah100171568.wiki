@@ -24,5 +24,5 @@
 
 | Test Number | Screen Print |
 | -------- | -------- |
-| <img src="![](https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/1.a%20test.png" alt="Image Alt Text"> | Content of cell 2 |
+| <img src="![](https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/1.a%20test.png"> | Content of cell 2 |
 

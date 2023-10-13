@@ -40,6 +40,11 @@
 | 2.bii | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/2.bii.png"> |
 | 2.c | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/2.c.png"> |
 | 2.d | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/2.d.png"> |
-| 2.e | <img src="#"> |
-| 2.f | <img src="#"> |
-| 2.g | <img src="#"> |
+| 2.di | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/2.di.png"> |
+| 2.e | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/2.e.png"> |
+| 2.ei | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/2.ei.png"> |
+| 2.f | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/2.f.png"> |
+| 2.fi | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/2.fi.png"> |
+| 2.g | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/2.g.png"> |
+
+

@@ -35,7 +35,9 @@
 | 1.i | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/1.i%20test.png"> |
 | 2.a | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/2.a%20test.png"> |
 | 2.ai | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/2.ai.png"> |
-| 2.b | <img src="#"> |
+| 2.b | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/2.b.png"> |
+| 2.bi | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/2.bi.png"> |
+| 2.bii | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/2.bii.png"> |
 | 2.c | <img src="#"> |
 | 2.d | <img src="#"> |
 | 2.e | <img src="#"> |

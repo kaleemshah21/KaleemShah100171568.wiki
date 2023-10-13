@@ -1,7 +1,7 @@
 # Design
 
 features of the program:
-The features my program has include a Menu with the following options:
+
 1. Add a song
 2. Remove a song
 3. Print all songs

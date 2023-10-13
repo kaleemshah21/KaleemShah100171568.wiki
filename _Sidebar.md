@@ -1,4 +1,4 @@
-# https://github.com/kaleemshah21/KaleemShah100171568/wiki
+--silent # https://github.com/kaleemshah21/KaleemShah100171568/wiki
 
 # https://github.com/kaleemshah21/KaleemShah100171568/wiki/Design
 

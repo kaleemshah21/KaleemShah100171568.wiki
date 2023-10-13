@@ -10,6 +10,6 @@ Features required for the project:
 | Song Name | Artist Name | Plays |
 | -------- | -------- | -------- |
 |  Dreams at Midnight | Luna Aurora |
-| Row 2, Column 1 | Row 2, Column 2 |
-| Row 3, Column 1 | Row 3, Column 2 |
+| Whispers in the Rain | Silver Harmony |
+| Neon Sunshine | Dreamcatcher |
 

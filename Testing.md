@@ -22,4 +22,7 @@
 
 ## Testing Screen Prints
 
-![1.a](![](https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/1.a%20test.png))
+| Test Number | Screen Print |
+| -------- | -------- |
+| <img src="![](https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/1.a%20test.png" alt="Image Alt Text"> | Content of cell 2 |
+

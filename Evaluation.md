@@ -1,1 +1,3 @@
 # Evaluation
+
+All in all, I have met all the requirements set at the start of the project and I have also added a few more features such as selecting a random song, outputting all songs made by a given artist, and changing the plays of a song that has been selected. If I were to do this again in the future, I would spend more time on making both the menu and overall program more colourful and more aesthetically pleasing. If time wasnt an issue I would also like to have implemented features like shuffling the whole playlist to give the user a unique list of the songs.

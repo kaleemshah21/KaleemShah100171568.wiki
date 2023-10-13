@@ -18,3 +18,6 @@
 |            | e                | Test whether the "Update a Song's Number of Plays" feature works | "Electric Dreams at Midnight", 102<br>"Not a song", 102 | String, int | The first test should provide a success message and update the plays. The second set of data should be rejected, and a message should be displayed as the song doesn't exist. |
 |            | f                | Test whether the "Print All Songs by a Given Artist" feature works | "Luna Aurora"<br>"Not an artist" | String | The first test should be accepted as it's a valid artist and should display the song "Electric Dreams at Midnight." The second set of data should return a message saying "no songs by this artist." |
 |            | g                | Test whether the "Print a Random Song" feature works | None                | none              | The test should show a random song chosen from all the songs in the playlist. This test will be done numerous times to show this. |
+
+
+## Testing Screen Prints

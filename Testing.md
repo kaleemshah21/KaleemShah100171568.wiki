@@ -26,4 +26,10 @@
 | -------- | -------- |
 | 1.a | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/1.a%20test.png"> |
 | 1.b | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/1.b%20test.png"> |
-
+| 1.c | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/1.c%20test.png"> |
+| 1.d | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/1.d%20test.png"> |
+| 1.e | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/1.e%20test.png"> |
+| 1.f | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/1.f%20test.png"> |
+| 1.g | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/1.g%20test.png"> |
+| 1.h | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/1.h%20test.png"> |
+| 1.i | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/testing_images/1.i%20test.png"> |

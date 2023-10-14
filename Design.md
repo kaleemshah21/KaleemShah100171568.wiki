@@ -31,10 +31,6 @@ features of the program:
 
 
 
-UML Diagram version 1:
-
-![](https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/uml%20diagram%20v1.PNG)
-
 
 | UML Diagram (v1) |
 |:----------------:|
@@ -46,10 +42,6 @@ UML Diagram version 1:
 |:----------------------:|
 | <img src="https://github.com/kaleemshah21/KaleemShah100171568/raw/main/wiki_images/use%20case%20diagram%20v1.PNG" width="800"> |
 
-
-Use Case Diagram version 2:
-
-![](https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/use%20case%20diagram%20v1.PNG)     
 
 
 | Name | Flow Chart        |

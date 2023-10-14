@@ -38,13 +38,13 @@ UML Diagram version 1:
 
 | UML Diagram (v1) |
 |:----------------:|
-| <img src="https://github.com/kaleemshah21/KaleemShah100171568/raw/main/wiki_images/uml%20diagram%20v1.PNG" width="400"> |
+| <img src="https://github.com/kaleemshah21/KaleemShah100171568/raw/main/wiki_images/uml%20diagram%20v1.PNG" width="800"> |
 
 
 
 | Use Case Diagram (v1) |
 |:----------------------:|
-| <img src="https://github.com/kaleemshah21/KaleemShah100171568/raw/main/wiki_images/use%20case%20diagram%20v1.PNG" width="400"> |
+| <img src="https://github.com/kaleemshah21/KaleemShah100171568/raw/main/wiki_images/use%20case%20diagram%20v1.PNG" width="800"> |
 
 
 Use Case Diagram version 2:

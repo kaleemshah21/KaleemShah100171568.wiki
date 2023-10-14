@@ -40,9 +40,9 @@ Use Case Diagram version 2:
 ![](https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/use%20case%20diagram%20v1.PNG)     
 
 
-| Heading 1 | Heading 2        |
+| Name | Flow Chart        |
 |-----------|------------------|
-| Content 1 | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/Add%20a%20song%20feature%20flowchart.png"> |
+| Add a Song Feature | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/Add%20a%20song%20feature%20flowchart.png"> |
 | Content 1 | <img src=""> |
 
     

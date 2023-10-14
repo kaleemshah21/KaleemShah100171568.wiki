@@ -34,13 +34,13 @@ features of the program:
 
 | UML Diagram (v1) |
 |:----------------:|
-| <img src="https://github.com/kaleemshah21/KaleemShah100171568/raw/main/wiki_images/uml%20diagram%20v1.PNG" width="800"> |
+| <img src="https://github.com/kaleemshah21/KaleemShah100171568/raw/main/wiki_images/uml%20diagram%20v1.PNG" width="600"> |
 
 
 
 | Use Case Diagram (v1) |
 |:----------------------:|
-| <img src="https://github.com/kaleemshah21/KaleemShah100171568/raw/main/wiki_images/use%20case%20diagram%20v1.PNG" width="800"> |
+| <img src="https://github.com/kaleemshah21/KaleemShah100171568/raw/main/wiki_images/use%20case%20diagram%20v1.PNG" width="600"> |
 
 
 

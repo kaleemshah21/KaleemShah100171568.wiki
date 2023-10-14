@@ -43,6 +43,8 @@ Use Case Diagram version 2:
 | Name | Flow Chart        |
 |-----------|------------------|
 | Add a Song Feature | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/Add%20a%20song%20feature%20flowchart.png"> |
-| Content 1 | <img src=""> |
+| Remove a Song Feature | <img src="wiki_images/Remove a program feature flowchart.png"> |
+| Print all Songs Feature | <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/print%20all%20songs%20flowchart.png"> |
+| Print all Songs above certain Plays Feature | <img src="wiki_images/print all songs above flowchart.png"> |
 
     

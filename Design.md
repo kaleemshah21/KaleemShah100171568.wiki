@@ -34,7 +34,7 @@ features of the program:
 
 | UML Diagram (v1) |
 |:----------------:|
-| <img src="https://github.com/kaleemshah21/KaleemShah100171568/raw/main/wiki_images/uml%20diagram%20v1.PNG" width="600"> |
+| <img src="https://github.com/kaleemshah21/KaleemShah100171568/blob/main/wiki_images/UML%20diagram%20V2.png" width="600"> |
 
 
 
